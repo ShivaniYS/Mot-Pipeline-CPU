@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+highway_env/
+venv/
+env/
+
+# Model weights
+*.pt
+
+# Output files
+*.mp4
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db

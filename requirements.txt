@@ -1,0 +1,15 @@
+# Core dependencies (CPU stable versions)
+
+numpy==1.26.4
+opencv-python==4.8.1.78
+scipy==1.11.4
+filterpy==1.4.5
+pandas==2.1.4
+
+torch==2.2.2
+torchvision==0.17.2
+ultralytics==8.2.0
+
+# Optional
+loguru==0.7.2
+pytest==7.4.4
